@@ -1,0 +1,30 @@
+CATALUNYACRAFT 0.4  |  INFORME DE CONTINUIDAD Y ESPACIO
+Minecraft Java 1.21.4 · escala nominal 1:2 · un jugador
+
+INSTALACIÓN
+Descarga A y B. Ambos son archivos ZIP normales y contienen la misma carpeta raíz CatalunyaCraft-0.4 con archivos complementarios. Selecciona los dos y extrae su contenido en el mismo directorio saves. En Windows, si el asistente añade una carpeta con el nombre del archivo, quita ese último nivel en el destino. Debe quedar una sola carpeta saves/CatalunyaCraft-0.4 con level.dat, region, data y datapacks. No abras el mundo hasta completar ambas extracciones. Si ya hay una copia jugada, utiliza otra carpeta limpia. No mezcles con 0.3. No hace falta descargar los archivos de desarrollo.
+
+MEDIDAS
+A    354.017.086 bytes
+B    325.095.124 bytes
+Instalación    946.120.941 bytes lógicos
+Regiones       926.912.512 bytes
+ZIP e instalación juntos    1.625.233.151 bytes
+Reserva unos 2 GB libres para esta versión. Los avances, copias anteriores, mapas y temporales ocupan espacio adicional.
+La extrapolación lineal de regiones a 31.355.469 chunks es de 274,55 GB. Varía según el relieve, el agua y las construcciones. No garantiza que toda Catalunya quepa en 500 GB.
+
+PRUEBAS REALIZADAS
+Se verificaron los 12.504 archivos al descomprimir ambos ZIP en memoria y compararlos byte por byte con la carpeta de generación. No hay nombres duplicados. Cada archivo de región pertenece íntegramente a A o a B. La división de archivos no corta ninguna región.
+7 sectores. 105.860 chunks únicos. No faltan chunks del manifiesto ni hay solapamientos. Se comprobaron los sectores Anvil, la descompresión y las alturas.
+Esterri conserva sus 15.876 chunks y sigue separado de Tarragona por vacío. El conjunto Tarragona–corredor–Reus cuenta con 89.984 chunks comunicados. El mundo comienza junto a la plaza del Mercadal. Usa /function catalunya:reus o /function catalunya:tarragona para cambiar de destino.
+
+UNIONES
+Se revisaron 1.048 chunks junto a cinco tramos compartidos. Se compararon 8.432 pares de columnas enfrentadas en X 1024, X 3056, X 4032, Z 82544 y Z 83536. De ellos, 985 pares de agua sin saltos superiores a un bloque. El mapa de alturas también cuenta edificios, vegetación, tendidos y tejados. No todo cambio de altura es un corte.
+Se corrigieron dos accesos de carretera en X 1024 junto a Z 81970 y Z 83536 junto a X 3592 mediante rampas de transición. Se elevaron 465 columnas. Se volvieron a revisar los bordes. Los cuatro chunks modificados de la versión 0.3 se limitan a la rampa de Tarragona. Los demás son idénticos tras descomprimir su contenido NBT.
+Quedaron dos alertas del detector de pavimentos en X 1024, Z 81499 y 81500. La inspección encontró una fachada con interior junto al asfalto. Se conservó para evitar destruir el edificio.
+Una búsqueda sobre las alturas encontró un trazado de 8.949 pasos entre las inmediaciones de ambos centros, desde X -558 Z 80942 hasta X 5392 Z 82939. Cruza X 1024 en Z 82810 y X 3056 en Z 83186. Ningún paso varía más de un bloque de altura y se mantiene en la zona permitida. Es una prueba geométrica. No simula colisiones, agua, vallas, movimiento real ni el comportamiento de los comandos.
+El borde irregular usa el datapack de viajes para devolver al jugador a Tarragona si sale de la zona sur generada. No se ha comprobado en el cliente. No se certifica que cada fachada, camino o cueva carezca de artefactos visuales.
+
+SHA-256
+A  861c8d5ae4359f655f94ef9ef6fb3333c774e71d05510b7a8763ae79bb98a451
+B  29e573610f8cc19aa2b2c77ead336d112b67d7c8f91451299f24d4ae1a3ffa53
