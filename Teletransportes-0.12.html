@@ -1,0 +1,47 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teletransportes · CatalunyaCraft 0.12</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1c25;color:#eff8f8;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1040px,93%);margin:38px auto}header{position:relative;overflow:hidden;padding:28px 30px;background:#13333d;border-radius:18px}
+header:before{content:'';position:absolute;inset:auto 0 0 auto;width:32%;height:100%;opacity:.18;background:repeating-linear-gradient(45deg,transparent 0 18px,#7fdac8 18px 19px),repeating-linear-gradient(-45deg,transparent 0 18px,#7fdac8 18px 19px);mask-image:linear-gradient(to left,black,transparent);pointer-events:none}
+strong{font-size:13px;letter-spacing:2px;color:#b9f4ab}h1{font-size:clamp(30px,5vw,47px);letter-spacing:-.04em;margin:7px 0 8px}p{margin:6px 0 14px;color:#c0d3d8;max-width:780px}
+button,input{color:inherit;background:#14303c;border:1px solid #33515b;padding:10px 15px;border-radius:9px;font:inherit;cursor:pointer}button:hover,button[aria-pressed=true]{color:#10262d;background:#b9f4ab}input{width:100%;cursor:text;margin-top:22px;padding:14px 18px}input::placeholder{color:#aec6cb}
+nav,.command{display:flex;align-items:center;gap:8px;flex-wrap:wrap}nav{margin:12px 0 18px}nav button{font-size:14px;padding:7px 12px}
+output{margin-left:auto;color:#a6bec6;font-size:14px}code{color:#9fe5dc;user-select:all;overflow-wrap:anywhere;font-size:14px}
+article{display:grid;grid-template-columns:26% 1fr 22% 95px;align-items:center;gap:8px;padding:16px 12px;border-top:1px solid #28434f}article:hover{background:#102832}article button,.command button{font-size:13px;padding:8px 11px}article span{font:14px monospace;color:#c7d7e3}small{font-size:13px;color:#a7c3ca;display:block;margin-top:4px}aside{background:#102832;border-left:3px solid #a7e69a;padding:14px 19px;margin:18px 0}aside p{margin:0}summary{cursor:pointer;color:#aee9b7}
+@media(max-width:850px){main{margin:16px auto}header{padding:18px}article{grid-template-columns:1fr auto;padding:16px 2px}article code{grid-row:2;grid-column:1/-1}article button{grid-column:2;grid-row:1}article span{grid-row:3;grid-column:1/-1}output{width:100%}nav{gap:5px}nav button{padding:6px 8px}}
+</style>
+<main><header><strong>CATALUNYACRAFT　/　0.12</strong><h1>Teletransportes</h1><p>Abre el chat en el mundo normal y pega el comando de tu destino. Pulsa Intro para viajar. Para consultar el menú dentro de Minecraft, usa la ayuda.</p><div class="command"><code>/function catalunya:ayuda</code><button>Copiar</button></div></header>
+<aside><p>Java 1.21.4 · Un jugador. Viajar cambia el borde global y los puntos de reaparición personal y del mundo. En las cuevas reapareces en superficie.</p></aside>
+<details><summary>Barcas, cuevas y Esterri</summary><p>Las playas entregan una barca de roble. Colócala en el agua y sigue Ruta-marina.txt. Lleva antorchas a las cuevas. Para salir, viaja a Tarragona o Vilanova. Esterri está separado por vacío y requiere usar las funciones de viaje para cambiar el borde.</p></details>
+<input type="search" aria-label="Buscar destino, comando o coordenadas" placeholder="Destino, comando o coordenada" autocomplete="off">
+<nav><button aria-pressed="true">Todos</button><button>Localidades</button><button>Barcas</button><button>Cuevas</button><output aria-live="polite"></output></nav>
+<section></section><p id="aviso" role="status"></p></main>
+<script>
+const data=[["Cambrils", "/function catalunya:cambrils", "-2567 -1796 85818", "Destino", "Localidades"], ["Salou", "/function catalunya:salou", "673 -1796 85326", "Destino", "Localidades"], ["Vila-seca", "/function catalunya:vila_seca", "898 -1775 83312", "Destino", "Localidades"], ["Reus", "/function catalunya:reus", "-577 -1737 80946", "Destino", "Localidades"], ["Torreforta", "/function catalunya:torreforta", "3903 -1787 82926", "Destino", "Localidades"], ["Tarragona", "/function catalunya:tarragona", "5410 -1768 82953", "Destino", "Localidades"], ["Altafulla", "/function catalunya:altafulla", "10384 -1777 81636", "Destino", "Localidades"], ["Torredembarra", "/function catalunya:torredembarra", "11147 -1789 81489", "Destino", "Localidades"], ["Creixell", "/function catalunya:creixell", "12969 -1778 80352", "Destino", "Localidades"], ["Roda de Berà", "/function catalunya:roda", "13791 -1771 79324", "Destino", "Localidades"], ["Coma-ruga", "/function catalunya:coma_ruga", "16409 -1796 79576", "Destino", "Localidades"], ["El Vendrell", "/function catalunya:el_vendrell", "16818 -1763 77421", "Destino", "Localidades"], ["Calafell", "/function catalunya:calafell", "18215 -1780 78555", "Destino", "Localidades"], ["Segur de Calafell", "/function catalunya:segur", "19816 -1796 78935", "Destino", "Localidades"], ["Cunit", "/function catalunya:cunit", "21037 -1793 78609", "Destino", "Localidades"], ["Cubelles", "/function catalunya:cubelles", "22503 -1791 78072", "Destino", "Localidades"], ["Vilanova i la Geltrú", "/function catalunya:vilanova", "24654 -1788 77189", "Destino", "Localidades"], ["Sant Pere de Ribes", "/function catalunya:ribes", "26593 -1775 75219", "Destino", "Localidades"], ["Sitges", "/function catalunya:sitges", "28088 -1796 76600", "Destino", "Localidades"], ["Garraf", "/function catalunya:garraf", "31835 -1795 75676", "Destino", "Localidades"], ["Les Botigues de Sitges", "/function catalunya:botigues", "33669 -1796 74986", "Destino", "Localidades"], ["Castelldefels", "/function catalunya:castelldefels", "34960 -1795 74177", "Destino", "Localidades"], ["Gavà", "/function catalunya:gava", "36028 -1789 72723", "Destino", "Localidades"], ["Viladecans", "/function catalunya:viladecans", "36653 -1788 72105", "Destino", "Localidades"], ["Gavà Mar", "/function catalunya:gava_mar", "36685 -1794 74755", "Destino", "Localidades"], ["El Prat · sector oeste", "/function catalunya:aeropuerto", "38973 -1795 73042", "Destino", "Localidades"], ["Playa de Cambrils", "/function catalunya:barca_cambrils", "-2163 -1797 85779", "Destino", "Barcas"], ["Playa de Salou", "/function catalunya:barca", "672 -1797 85393", "Destino", "Barcas"], ["Playa de Tarragona", "/function catalunya:playa", "5606 -1797 83194", "Destino", "Barcas"], ["Playa de Torredembarra", "/function catalunya:barca_torre", "11664 -1797 81709", "Destino", "Barcas"], ["Playa de Coma-ruga", "/function catalunya:barca_coma", "16200 -1797 79676", "Destino", "Barcas"], ["Playa de Cubelles", "/function catalunya:barca_cubelles", "22600 -1797 78571", "Destino", "Barcas"], ["Playa de Sitges", "/function catalunya:barca_sitges", "28000 -1797 76640", "Destino", "Barcas"], ["Playa de Castelldefels", "/function catalunya:barca_castelldefels", "34900 -1797 75022", "Destino", "Barcas"], ["Playa de Gavà Mar", "/function catalunya:barca_gava", "36900 -1797 74891", "Destino", "Barcas"], ["Esterri d’Àneu", "/function catalunya:esterri", "15 -1318 -1", "Destino", "Localidades"], ["Cueva de Tarragona", "/function catalunya:cueva", "5355 -1810 82887", "Superficie en 5410 -1768 82953", "Cuevas"], ["Cueva de Vilanova", "/function catalunya:cueva_vilanova", "24632 -1828 77191", "Superficie en 24654 -1788 77189", "Cuevas"]],sel=q=>document.querySelector(q),normal=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9-]+/g,' ').trim()
+let group='Todos'
+const item=(tag,value)=>{let e=document.createElement(tag);e.textContent=value;return e}
+function draw(){
+ const q=normal(sel('input').value),box=sel('section')
+ box.replaceChildren()
+ for(const [name,cmd,xyz,spawn,kind] of data){
+  if((group!='Todos'&&kind!=group)||!normal([name,cmd,xyz].join(' ')).includes(q))continue
+  let row=item('article',''),title=item('b',name)
+  if(spawn!='Destino')title.append(item('small','Reaparición en '+spawn.toLowerCase()))
+  row.append(title,item('code',cmd),item('span','X Y Z   '+xyz),item('button','Copiar'))
+  box.append(row)
+ }
+ sel('output').textContent=box.childElementCount+' de '+data.length+' destinos'
+ if(!box.childElementCount)box.append(item('p','Sin resultados. Prueba otra localidad o cambia el filtro.'))
+}
+for(const btn of document.querySelectorAll('nav button'))btn.onclick=()=>{group=btn.textContent;for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-pressed',String(btn==b));draw()}
+sel('input').oninput=draw
+document.addEventListener('click',async e=>{
+ const b=e.target;if(!b.matches('article button,.command button'))return
+ let code=b.parentElement.querySelector('code')
+ try{await navigator.clipboard.writeText(code.textContent);b.textContent='Copiado'}
+ catch{const r=document.createRange();r.selectNodeContents(code);getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='Ctrl+C'}
+ setTimeout(()=>b.textContent='Copiar',1900)
+})
+draw()
+</script></html>

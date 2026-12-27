@@ -1,0 +1,130 @@
+Continúa CatalunyaCraft-Dev en español. Trabaja sobre la última versión disponible. Genera en tu entorno por tandas, sin requerir el PC del usuario. No prometas ejecución en segundo plano ni publiques sin autorización.
+Objetivo: toda Catalunya en un solo mundo de Minecraft Java 1.21.4 vanilla de supervivencia a escala horizontal 1:2. Mantén edificios, relieve, interiores aproximados, vías, recursos, árboles, cuevas y minerales. Reserva subsuelo para metro y mar continuo navegable. Sin mods ni plugins. Se admiten los datapacks integrados de altura y viajes. No garantices estructuras vanilla como minas abandonadas. Máximo de diseño 500 GB incluyendo auxiliares, cachés y temporales. No hay cuota automática.
+Estado 0.12. Parte de la 0.11 original limpia (doce archivos A a L de la 0.11). Extrae M y N de la 0.12 en otro directorio y usa python actualizar.py /ruta/CatalunyaCraft-0.11 /ruta/CatalunyaCraft-0.12 desde el kit. Emplea una copia llamada CatalunyaCraft para Arnis. Mantén intactas todas las regiones históricas. Si faltan M y N, regenera solo 24 y 25 en una copia limpia de la 0.11 con la secuencia del README.
+Si falta el mundo, lee README.md de CatalunyaCraft-Dev-0.12.zip. Ejecuta reconstruir.py --plan y después reconstruir.py con ruta absoluta a Arnis oficial 3.6.0 en una carpeta nueva. Las fuentes remotas pueden variar. El script integrado no se ha probado completo en una segunda ejecución. Verifica áreas, relieve, rampas, bordes y destinos antes de entregar. Las rampas y el ajuste de la 0.5 son específicos de esta generación. Usa rampas.py, adjust5.py , rampas7.py y rampas8.py únicamente si has comprobado alturas y materiales. La reconstrucción automática no aplica esos cuatro parches.
+Para extender, usa --one-world --world-name=CatalunyaCraft --scale=0.5 --height-multiplier=1 --ground-level=64 --christmas off --mode=geo-terrain --caves --interior --gamemode=survival --map-preview --signage=full. Usa el directorio padre en --output-dir y una sola área en --bbox. Mantén el origen del manifiesto. Los límites de extend12.py son semiabiertos y están alineados a chunks. No vuelvas a generar áreas terminadas. Compara los chunks descomprimidos antes y después. Si se divide la descarga, cada .mca debe estar íntegro en un único paquete. Valida la unión de todos los archivos y revisa cada línea de unión por si hay desniveles anómalos. Corrige cortes reales sin aplanar fachadas ni puentes.
+La 0.12 tiene 837873 chunks en 25 sectores. Reus, Tarragona, Vila-seca, Cambrils, Salou, Altafulla, Torredembarra, Creixell, Roda de Berà, Coma-ruga, El Vendrell, Calafell, Segur, Cunit, Cubelles, Vilanova i la Geltrú, Sant Pere de Ribes, Sitges, Garraf, Les Botigues, Castelldefels, Gavà, Viladecans, Gavà Mar y parte del aeropuerto de El Prat están unidos. Esterri sigue separado por vacío. Metro y minas abandonadas pendientes. Propongo completar El Prat y avanzar hacia L’Hospitalet antes de Barcelona. Al ampliar modifica el borde, los comandos y el control de límites irregulares en limite.mcfunction o los jugadores volverán al centro de Tarragona. Entrega ZIP, vista previa, cifras de espacio, pruebas y prompt actualizado.
+
+Comprueba las rampas de todas las versiones, incluida la 0.9. El script de regeneración no aplica los parches locales. Revisa y actualiza la proyección GPS del visor si modificas el origen. Para una actualización conserva cada región .mca intacta y comprueba su SHA-256 antes de generar la ampliación.
+
+Al ampliar conserva /function catalunya:ayuda, documenta cada destino en el propio .mcfunction y regenera TELETRANSPORTES.md, el buscador y el visor. Al actualizar worldborder ignora los comentarios iniciales. Revalida todos los comandos de TP y puntos de reaparición.
+Frente a Gavà Mar hay un fondo sintético de hasta 32 bloques con grava y tres capas de piedra. Respeta las transiciones al ampliar y estudia la cota del metro. No lo des por construido. No se ha abierto el cliente de Minecraft. El lote tiene 38 viajes, 9 barcas y 7 menús. Si falta espacio de guardado, prioriza deltas. No borres archivos sin autorización.
+
+Extrae los catorce ZIP de A a N en el mismo destino antes de abrir el mundo.
+CatalunyaCraft 0.12 | Java 1.21.4 | Un jugador
+Extrae la carpeta CatalunyaCraft-0.12 dentro de saves. Mantén las partidas anteriores separadas.
+Conserva ambos datapacks. El de altura es imprescindible. Permite funciones experimentales si el juego lo solicita.
+Apareces en Gavà. El corredor enlaza con Tarragona. Esterri sigue separado por vacío.
+Para viajar, usa el chat
+/function catalunya:ayuda
+/function catalunya:gava
+/function catalunya:viladecans
+/function catalunya:gava_mar
+/function catalunya:aeropuerto
+/function catalunya:barca_gava
+/function catalunya:cueva_vilanova
+/function catalunya:garraf
+/function catalunya:botigues
+/function catalunya:castelldefels
+/function catalunya:barca_castelldefels
+/function catalunya:vilanova
+/function catalunya:ribes
+/function catalunya:sitges
+/function catalunya:barca_sitges
+/function catalunya:calafell
+/function catalunya:segur
+/function catalunya:cunit
+/function catalunya:cubelles
+/function catalunya:barca_cubelles
+/function catalunya:el_vendrell
+/function catalunya:creixell
+/function catalunya:roda
+/function catalunya:coma_ruga
+/function catalunya:barca_coma
+/function catalunya:torredembarra
+/function catalunya:altafulla
+/function catalunya:barca_torre
+/function catalunya:cambrils
+/function catalunya:barca_cambrils
+/function catalunya:salou
+/function catalunya:vila_seca
+/function catalunya:barca
+/function catalunya:reus
+/function catalunya:tarragona
+/function catalunya:torreforta
+/function catalunya:esterri
+/function catalunya:cueva
+/function catalunya:playa
+Los viajes cambian la reaparición y el borde global. La playa entrega una barca y el sur es +Z.
+El mapa del sur es irregular. El datapack intenta devolverte al centro de Tarragona al salir del área cubierta. Evita acercarte al vacío y conserva una copia antes de jugar. No probado dentro del cliente.
+No incluye los avances hechos en otras copias. No mezcles archivos de regiones.
+FUENTES
+
+Arnis 3.6.0 https://github.com/louis-e/arnis (no se redistribuye su ejecutable)
+Datos © colaboradores de OpenStreetMap, ODbL https://www.openstreetmap.org/copyright
+Overture Maps Foundation https://docs.overturemaps.org/attribution/
+Relieve Mapterhorn https://mapterhorn.com/
+Cobertura ESA WorldCover 2021 https://esa-worldcover.org/
+Altura de vegetación Meta/WRI https://www.wri.org/data/global-tree-canopy-height
+
+Actualización opcional desde la 0.11 original sin jugar. Extrae solo M y N en una carpeta nueva y copia los 769 archivos .mca de region de la 0.11 dentro de region de la 0.12. No debe coincidir ningún nombre de región. No copies otros archivos ni mezcles partidas guardadas.
+Consulta datapacks/viajes/TELETRANSPORTES.md para ver todos los destinos. Solo se incluye parte del aeropuerto. El fondo profundo frente a Gavà Mar es sintético.
+
+
+Espacio del mundo en bytes 6750710534
+Bytes por chunk con todos los archivos 8057
+Superficie nominal en km², también cuenta el agua 857.981952
+Megabytes por km² nominal 7.868
+Sector 24 bytes de región 458289152 chunks 61440 bytes por chunk sin auxiliares 7459
+Sector 25 bytes de región 155648000 chunks 15360 bytes por chunk sin auxiliares 10133
+Objetivo global en bytes 500000000000
+Proyección orientativa solo del mundo para el supuesto de 32000 km² a densidad media actual, GB 251.8
+
+old region files identical
+1 15876
+2 3782
+3 25152
+4 2928
+5 5002
+6 16256
+7 36864
+8 34036
+9 26496
+10 10985
+11 6096
+12 47488
+13 6144
+14 37056
+15 44544
+16 49152
+17 67584
+18 40960
+19 40960
+20 51200
+21 61440
+22 49152
+23 81920
+24 61440
+25 15360
+total 837873
+no missing or duplicate chunks Counter({b'bedrock': 76800, b'diamond_ore': 76799, b'iron_ore': 76791, b'water': 53451, b'_log': 21169})
+
+36900 74891 74904
+34900 75035 34900 75496 461 bad 0 [] []
+34900 75496 36900 75496 2000 bad 0 [] []
+36900 75496 36900 74904 592 bad 0 [] []
+length 3053
+
+0.11 regions 769
+0.12 exact 46192
+
+CatalunyaCraft-0.12-M.zip 257746863 752025ae59cc8025b56e4869ad81c801bb2fb4feb843eb4fe4d4d065fbe655e0
+
+CatalunyaCraft-0.12-N.zip 254833684 85c78bae416482525d8d17f948e786d71582f74348664b83ec042f265b3bc63e
+
+chunks checked 958 bedrock sections {-1856, -1872}
+water pairs 846 steps>1 [] longest abrupt end 51
+road pairs 513 steps>1 [] longest abrupt end 8
+water pairs 9 steps>1 [] longest abrupt end 6
+road pairs 132 steps>1 [] longest abrupt end 11
+Se revisaron las dos uniones. La prueba compara materiales enfrentados y no descarta cortes de fachadas o vegetación.
