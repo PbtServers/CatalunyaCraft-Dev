@@ -1,30 +1,34 @@
-CATALUNYACRAFT 0.4  |  INFORME DE CONTINUIDAD Y ESPACIO
-Minecraft Java 1.21.4 · escala nominal 1:2 · un jugador
+Continúa CatalunyaCraft-Dev en español. Trabaja por tandas en tu entorno. El usuario NO ha descargado nada y solo quiere los enlaces e instrucciones de instalación cuando esté toda Catalunya. Conserva cada avance recuperable. No prometas ejecución en segundo plano ni publiques sin autorización. Hay 300 GB libres en su disco. Procura dejar margen para jugar e instalar por partes, sin duplicar la partida. Presupuesto global de proyecto 500 GB. El almacenamiento de la biblioteca es independiente y limitado. No borres nada sin permiso.
+Objetivo de supervivencia en Minecraft Java 1.21.4 vanilla a escala horizontal 1:2. Mantén relieve, edificios e interiores aproximados, vías, árboles, cuevas y minerales. Reserva subsuelo para metro y mar navegable. Sin mods ni plugins. Conserva ambos datapacks. No afirmes que hay minas abandonadas ni metro construido.
+Estado 0.14 del 27 de diciembre de 2026. Para recuperar la partida usa el instalador del kit 0.14 y los 16 ZIP especificados por instalacion.json. Son A a L de la 0.11, M a O de la 0.13 y P de la 0.14. Los ZIP de la 0.12 no se usan. El instalador solo extrae los archivos vigentes y admite reanudación. Ejecuta python instalar.py CARPETA_ZIP CARPETA_DESTINO con Python 3.11+. No sobreescribas mundos ni elimines archivos de la biblioteca. Utiliza una copia llamada CatalunyaCraft y conserva el manifiesto.
+29 sectores, 923889 chunks y 928 regiones. Escala 1:2. Corredor de Cambrils a L’Hospitalet, incluyendo zonas de Sant Boi, Cornellà, Sant Joan Despí, El Prat, delta, aeropuerto y sur del puerto. Esterri sigue separado por vacío. 46 TP, 10 con barca. Fondo sintético profundo frente a Gavà Mar. Metro sin excavar. Las señales de metro no implican túneles. No se ha probado dentro del cliente. El nuevo sector abarca X 36352 a 40959 y Z 68608 a 70655. Se corrigieron 62 columnas en el lado nuevo. Las tres alertas de vial restantes son remates de muros.
+Siguiente ampliación sugerida hacia Barcelona, desde X 40960 hasta 42495 y Z 68608 hasta 70655 (12 regiones) si hay espacio suficiente. Verifica primero el almacenamiento persistente. El presupuesto de proyecto sigue siendo 500 GB, y el usuario dispone de 300 GB libres para instalar y jugar. La biblioteca tiene un límite propio, no publiques ni envíes datos a servicios externos sin aprobación.
+Usa Arnis 3.6.0 en modo One World sobre el mundo entero con los parámetros de torreforta.txt. Prepara la siguiente área 30 tomando extend14.py como ejemplo, usa rectángulos semiabiertos de regiones completas. Actualiza visor, comandos, menús y limite.mcfunction. Comprueba hashes de regiones anteriores, posibles cortes, rutas de agua y llegada y reaparición de cada TP. Mantén comentarios en las funciones. Empaqueta únicamente cambios y actualiza el índice sin duplicar archivos. No reutilices rampas14.py en otra partida sin comparar los bloques. Evita enlaces duros en las copias destinadas a jugar.
 
-INSTALACIÓN
-Descarga A y B. Ambos son archivos ZIP normales y contienen la misma carpeta raíz CatalunyaCraft-0.4 con archivos complementarios. Selecciona los dos y extrae su contenido en el mismo directorio saves. En Windows, si el asistente añade una carpeta con el nombre del archivo, quita ese último nivel en el destino. Debe quedar una sola carpeta saves/CatalunyaCraft-0.4 con level.dat, region, data y datapacks. No abras el mundo hasta completar ambas extracciones. Si ya hay una copia jugada, utiliza otra carpeta limpia. No mezcles con 0.3. No hace falta descargar los archivos de desarrollo.
+Espacio del mundo en bytes 7439635304
+Bytes por chunk con todos los archivos 8053
+Superficie nominal en km², también cuenta el agua 946.062336
+Megabytes por km² nominal 7.864
+Sector 29 bytes de región 338341888 chunks 36864 bytes por chunk sin auxiliares 9178
+Objetivo global en bytes 500000000000
+Proyección orientativa solo del mundo para el supuesto de 32000 km² a densidad media actual, GB 251.6
 
-MEDIDAS
-A    354.017.086 bytes
-B    325.095.124 bytes
-Instalación    946.120.941 bytes lógicos
-Regiones       926.912.512 bytes
-ZIP e instalación juntos    1.625.233.151 bytes
-Reserva unos 2 GB libres para esta versión. Los avances, copias anteriores, mapas y temporales ocupan espacio adicional.
-La extrapolación lineal de regiones a 31.355.469 chunks es de 274,55 GB. Varía según el relieve, el agua y las construcciones. No garantiza que toda Catalunya quepa en 500 GB.
+SHA verified 892 original regions
+887025 verified
 
-PRUEBAS REALIZADAS
-Se verificaron los 12.504 archivos al descomprimir ambos ZIP en memoria y compararlos byte por byte con la carpeta de generación. No hay nombres duplicados. Cada archivo de región pertenece íntegramente a A o a B. La división de archivos no corta ninguna región.
-7 sectores. 105.860 chunks únicos. No faltan chunks del manifiesto ni hay solapamientos. Se comprobaron los sectores Anvil, la descompresión y las alturas.
-Esterri conserva sus 15.876 chunks y sigue separado de Tarragona por vacío. El conjunto Tarragona–corredor–Reus cuenta con 89.984 chunks comunicados. El mundo comienza junto a la plaza del Mercadal. Usa /function catalunya:reus o /function catalunya:tarragona para cambiar de destino.
+36864 unique new chunks at expected coordinates Counter({b'diamond_ore': 36864, b'iron_ore': 36864, b'bedrock': 36864, b'water': 27387, b'glass': 19275, b'_log': 12389})
 
-UNIONES
-Se revisaron 1.048 chunks junto a cinco tramos compartidos. Se compararon 8.432 pares de columnas enfrentadas en X 1024, X 3056, X 4032, Z 82544 y Z 83536. De ellos, 985 pares de agua sin saltos superiores a un bloque. El mapa de alturas también cuenta edificios, vegetación, tendidos y tejados. No todo cambio de altura es un corte.
-Se corrigieron dos accesos de carretera en X 1024 junto a Z 81970 y Z 83536 junto a X 3592 mediante rampas de transición. Se elevaron 465 columnas. Se volvieron a revisar los bordes. Los cuatro chunks modificados de la versión 0.3 se limitan a la rampa de Tarragona. Los demás son idénticos tras descomprimir su contenido NBT.
-Quedaron dos alertas del detector de pavimentos en X 1024, Z 81499 y 81500. La inspección encontró una fachada con interior junto al asfalto. Se conservó para evitar destruir el edificio.
-Una búsqueda sobre las alturas encontró un trazado de 8.949 pasos entre las inmediaciones de ambos centros, desde X -558 Z 80942 hasta X 5392 Z 82939. Cruza X 1024 en Z 82810 y X 3056 en Z 83186. Ningún paso varía más de un bloque de altura y se mantiene en la zona permitida. Es una prueba geométrica. No simula colisiones, agua, vallas, movimiento real ni el comportamiento de los comandos.
-El borde irregular usa el datapack de viajes para devolver al jugador a Tarragona si sale de la zona sur generada. No se ha comprobado en el cliente. No se certifica que cada fachada, camino o cueva carezca de artefactos visuales.
+Verificado e instalado CatalunyaCraft-0.14-P.zip
+Mundo completo en /workspace/scratch/8acf535af21c/trabajo/tmpet6jvxrr/CatalunyaCraft-0.14
+OK 58660
 
-SHA-256
-A  861c8d5ae4359f655f94ef9ef6fb3333c774e71d05510b7a8763ae79bb98a451
-B  29e573610f8cc19aa2b2c77ead336d112b67d7c8f91451299f24d4ae1a3ffa53
+CatalunyaCraft-0.14-P.zip 253725073 001b2d70883005d2131bd041e0f18ca047c4fbcaa26c9cb3fc02fc856cc98716
+10109 changed 58660 total 7439635304 bytes
+
+37035 19gcp 20ss 20ss 20csb 24lgc 21gcp 21gcp 21gcp 21ss 21ss
+37654 26jl 25jl 20ss 20ss 20ss 23lgc 20ct 20ct 20ct 20ct
+40176 4f 5sg 5sg 4ss 4ss 7lgc 4ct 4gcp 4rc 4rt
+
+chunks checked 576 bedrock sections {-1872}
+water pairs 119 steps>1 [] longest abrupt end 5
+road pairs 444 steps>1 [37035 37654 40176] longest abrupt end 10
