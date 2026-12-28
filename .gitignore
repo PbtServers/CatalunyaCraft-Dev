@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+
+# Minecraft
+*.mca
+*.mcr
+*.dat
+*.dat_old
+session.lock
+region/
+entities/
+poi/
+playerdata/
+saves/
+
+# CatalunyaCraft
+paquetes/
+bin/
+mundos/
+progreso-Q/
+avance/
+desde-cero/
+CatalunyaCraft-Completo/
+publicacion/
+estado.json
+cola.json
+uniones.csv
+PAUSA
+.supervisor
+.bloqueo
+
+# Archivos temporales
+*.zip
+*.7z
+*.rar
+*.log
+*.part
+*.tmp
+*.parcial/
+temp-fix/
+tmp/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo

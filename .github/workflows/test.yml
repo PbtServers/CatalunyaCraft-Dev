@@ -1,0 +1,43 @@
+name: Pruebas
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  comprobar:
+    name: Python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.11', '3.12', '3.13', '3.14']
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: Comprobar sintaxis
+        run: python -m compileall -q .
+
+      - name: Ejecutar pruebas de CatalunyaCraft
+        run: python pruebas.py
+
+      - name: Verificar generación desde cero
+        run: python catalunya.py plan --desde-cero
+
+      - name: Verificar generación desde la base Q
+        run: python catalunya.py plan
+
+      - name: Verificar publicador de GitHub
+        run: python tools/publicar.py --help
