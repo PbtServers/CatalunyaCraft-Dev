@@ -1,0 +1,1 @@
+--bbox=42.61884,1.11047,42.63714,1.13527 --spawn-lat=42.6280 --spawn-lng=1.12325 --scale=0.5 --height-multiplier=1 --ground-level=64 --one-world --world-name=CatalunyaCraft --christmas off --mode=geo-terrain --caves --interior --gamemode=survival --map-preview --signage=full

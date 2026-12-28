@@ -1,0 +1,75 @@
+CatalunyaCraft | Java 1.21.4 | Un jugador
+Con Minecraft cerrado, coloca CatalunyaCraft-Completo en la carpeta saves.
+Conserva ambos datapacks. El de altura es imprescindible. Permite funciones experimentales si el juego lo solicita.
+Los destinos se diseñaron para la base 0.15. Comprueba las alturas en el mundo regenerado antes de viajar en supervivencia.
+Para viajar, usa el chat
+/function catalunya:ayuda
+/function catalunya:sants
+/function catalunya:espanya
+/function catalunya:barcelona
+/function catalunya:sagrada
+/function catalunya:montjuic
+/function catalunya:port_vell
+/function catalunya:gracia
+/function catalunya:gotic
+/function catalunya:sant_boi
+/function catalunya:cornella
+/function catalunya:hospitalet
+/function catalunya:campo
+/function catalunya:el_prat
+/function catalunya:delta
+/function catalunya:puerto
+/function catalunya:barca_prat
+/function catalunya:gava
+/function catalunya:viladecans
+/function catalunya:gava_mar
+/function catalunya:aeropuerto
+/function catalunya:barca_gava
+/function catalunya:cueva_vilanova
+/function catalunya:garraf
+/function catalunya:botigues
+/function catalunya:castelldefels
+/function catalunya:barca_castelldefels
+/function catalunya:vilanova
+/function catalunya:ribes
+/function catalunya:sitges
+/function catalunya:barca_sitges
+/function catalunya:calafell
+/function catalunya:segur
+/function catalunya:cunit
+/function catalunya:cubelles
+/function catalunya:barca_cubelles
+/function catalunya:el_vendrell
+/function catalunya:creixell
+/function catalunya:roda
+/function catalunya:coma_ruga
+/function catalunya:barca_coma
+/function catalunya:torredembarra
+/function catalunya:altafulla
+/function catalunya:barca_torre
+/function catalunya:cambrils
+/function catalunya:barca_cambrils
+/function catalunya:salou
+/function catalunya:vila_seca
+/function catalunya:barca
+/function catalunya:reus
+/function catalunya:tarragona
+/function catalunya:torreforta
+/function catalunya:esterri
+/function catalunya:cueva
+/function catalunya:playa
+Los viajes cambian la reaparición y el borde global. La playa entrega una barca y el sur es +Z.
+El mapa del sur es irregular. El datapack intenta devolverte al centro de Tarragona al salir del área cubierta. Evita acercarte al vacío y conserva una copia antes de jugar. No probado dentro del cliente.
+No incluye los avances hechos en otras copias. No mezcles archivos de regiones.
+FUENTES
+
+Arnis 3.6.0 https://github.com/louis-e/arnis (no se redistribuye su ejecutable)
+Datos © colaboradores de OpenStreetMap, ODbL https://www.openstreetmap.org/copyright
+Overture Maps Foundation https://docs.overturemaps.org/attribution/
+Relieve Mapterhorn https://mapterhorn.com/
+Cobertura ESA WorldCover 2021 https://esa-worldcover.org/
+Altura de vegetación Meta/WRI https://www.wri.org/data/global-tree-canopy-height
+
+Consulta la guía en datapacks/viajes/TELETRANSPORTES.md. Las rutas y retoques de la costa de Q son referencias históricas.
+Los TP de monumentos conducen a calles cercanas. Arnis omite algunos modelos especiales a escala 1:2. No todos los edificios reproducen el monumento original.
+Sagrada Família · modelo 3DMR 131 de 15313804.

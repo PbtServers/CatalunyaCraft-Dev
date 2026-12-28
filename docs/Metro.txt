@@ -1,0 +1,10 @@
+Reserva sugerida para metro, sin excavar. Suelo Y -1824. Altura libre de Y -1823 a -1818. Comprueba agua, terreno y cuevas antes de conectar estaciones. Roca madre observada en Y -1872. El túnel deberá llevar revestimiento donde cruce huecos.
+
+Vilanova i la Geltrú · estudio local de la 0.10
+Comprobación de un tramo recto hipotético entre X 24472 y 24791, de Z 77189 a 77195. Cada prueba cuenta un volumen de 320 × 7 × 8, incluyendo suelo y techo. Se han comparado 54 cotas de suelo entre Y -1860 y -1807. No se ha excavado ni se ha modificado la cota general propuesta.
+Y -1824 contiene 1.394 bloques de aire y 210 de agua. En X 24631, Z 77192 atraviesa una cavidad.
+Y -1843 contiene 158 de aire y ninguno de agua ni lava. Es la alternativa sin agua ni lava con menos aire según esta prueba.
+Y -1845 contiene 75 de aire y 4 de agua.
+El conteo se basa en los identificadores de bloque. No detecta bloques anegados ni simula flujos, pendientes, accesos o estaciones. Inspecciona la zona en el juego antes de construir.
+
+Gavà Mar 0.12. Fondo experimental hasta Y -1831. No uses la cota -1824 bajo la zona profunda. Comprueba techo, filtraciones y cavidades antes de excavar.

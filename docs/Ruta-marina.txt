@@ -1,0 +1,79 @@
+Salou a Tarragona en barca | Java 1.21.4
+Usa /function catalunya:barca para empezar en la playa con una barca. Colócala en el agua mirando al sur. Coordenadas con F3.
+Tramo                    X      Z
+Salida en Salou         672  85400
+Sur                     672  87000
+Este                   3800  87000
+Norte                  3800  85200
+Este                   5606  85200
+Norte, playa final     5606  83202
+
+Distancia de 10.332 bloques. Sigue los giros para evitar la costa y la zona sin generar. Para regresar directamente a Salou usa /function catalunya:salou. Para obtener una barca desde Tarragona usa /function catalunya:playa.
+
+Ampliación de Cambrils
+Usa /function catalunya:barca_cambrils y coloca la barca al sur de la arena.
+Inicio en el agua       -2163  85800
+Sur                     -2163  87000
+Este                      672  87000
+Norte, playa de Salou     672  85400
+Para seguir directo a Tarragona, en lugar de girar al norte en X 672, sigue al este hasta X 3800 y continúa por los giros anteriores. Se comprobaron 5.635 bloques hasta Salou o 12.767 hasta Tarragona sin entrar en Salou.
+
+Tarragona a Torredembarra en barca | 8.096 bloques
+Usa /function catalunya:playa y coloca la barca en el agua. Sigue las coordenadas X y Z de F3.
+Salida             5606  83202
+Sur                5606  83480
+Este              11664  83480
+Norte             11664  81720
+Desembarca hacia el norte. Para volver, usa /function catalunya:barca_torre y recorre los puntos en sentido inverso.
+
+Torredembarra a Coma-ruga en barca · 6.768 bloques
+Usa /function catalunya:barca_torre y coloca la barca en el agua. Sigue las coordenadas X y Z de F3.
+Salida             11664  81720
+Sur                11664  81820
+Este               16200  81820
+Norte              16200  79688
+Desembarca hacia el norte. Para volver, usa /function catalunya:barca_coma y recorre los puntos en sentido inverso.
+
+Coma-ruga a Cubelles en barca · 8528 bloques
+Usa /function catalunya:barca_coma y coloca la barca en el agua. Sigue estas coordenadas X y Z con F3.
+Salida             16200  79688
+Sur                16200  80200
+Este               22600  80200
+Norte              22600  78584
+Desembarca hacia el norte. Para volver, usa /function catalunya:barca_cubelles y recorre los puntos en sentido inverso.
+
+Cubelles a Sitges en barca · 8563 bloques
+Usa /function catalunya:barca_cubelles y coloca la barca en el agua. Sigue estas coordenadas X y Z con F3.
+Salida             22600  78584
+Sur                22600  79200
+Este               28000  79200
+Norte              28000  76653
+Desembarca hacia el norte. Para volver, usa /function catalunya:barca_sitges y recorre los puntos en sentido inverso.
+
+Sitges a Castelldefels en barca · 9412 bloques
+Usa /function catalunya:barca_sitges y coloca la barca en el agua. Sigue estas coordenadas X y Z con F3.
+Salida             28000  76653
+Sur                28000  77100
+Este               34900  77100
+Norte              34900  75035
+Desembarca hacia el norte. Para volver, usa /function catalunya:barca_castelldefels y recorre los puntos en sentido inverso.
+
+Castelldefels a Gavà Mar en barca · 3053 bloques
+Usa /function catalunya:barca_castelldefels y coloca la barca en el agua. Sigue estas coordenadas X y Z con F3.
+Salida             34900  75035
+Sur                34900  75496
+Este               36900  75496
+Norte              36900  74904
+Desembarca hacia el norte. Para volver, usa /function catalunya:barca_gava y recorre los puntos en sentido inverso.
+
+Gavà Mar a la playa de El Prat · 6.577 bloques
+Usa /function catalunya:barca_gava y coloca la barca en el agua. Puntos X y Z para F3
+Salida    36900 74904
+Sur       36900 75496
+Este      39280 75496
+Norte     39280 74560
+Este      40740 74560
+Norte     40740 73475
+Este      40806 73475
+Norte     40806 73417
+Desembarca hacia el norte. Para volver usa /function catalunya:barca_prat y recorre los puntos en sentido inverso.
